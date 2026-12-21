@@ -57,7 +57,7 @@
     "globals": "^17.15.0",
     "postcss": "^8.5.35",
     "typescript-eslint": "^8.73.0",
-    "webpack": "^5.113.0"
+    "webpack": "^5.114.0"
   },
   "resolutions": {
     "mini-css-extract-plugin": "2.4.5"
